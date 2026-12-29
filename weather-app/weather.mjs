@@ -14,6 +14,7 @@ export const getWeather = async (latitude, longitude, city) => {
 
     return temp;
   } catch (err) {
+    return null;
     console.log(`${city} error: ${err.message}`);
   }
 };

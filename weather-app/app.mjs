@@ -4,6 +4,7 @@ const results = await Promise.all([
   getWeather(999, 74.34, "Lahore"),   // jaan boojh kar ghalat latitude
   getWeather(24.86, 67.01, "Karachi"),
   getWeather(33.68, 73.05, "Islamabad"),
+  getWeather(34.01, 71.58, "Peshawar"),
 ]);
 console.log("Results:", results);
 
